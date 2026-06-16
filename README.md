@@ -6,12 +6,13 @@ A collection of exploratory data analysis projects. Each project includes a focu
 
 ## Projects
 
-| Project                                                | Dataset                             | Key Topics                                                           | Tools                       |
-| ------------------------------------------------------ | ----------------------------------- | -------------------------------------------------------------------- | --------------------------- |
-| [Telco Customer Churn](./eda/telco-churn/)             | 7K telecom customers (California)   | Churn drivers, high-risk segmentation, A/B test design               | pandas, seaborn, matplotlib |
-| [Forbes Highest-Paid Athletes](./eda/forbes-athletes/) | Top 10 athletes per year, 1990–2020 | Earnings trends, sport dominance, concentration analysis             | pandas, scipy, matplotlib   |
-| [Olist E-Commerce (Brazil)](./eda/olist-ecommerce/)    | ~100K orders, multiple tables       | Delivery delays, geographic analysis, seller risk, review impact     | pandas, seaborn, matplotlib |
-| [UK Online Retail](./eda/uk-retail/)                   | ~500K transactions, ~13 months      | Revenue trends, Pareto concentration, cohort retention, top products | pandas, matplotlib, seaborn |
+| Project                                                            | Dataset                             | Key Topics                                                                | Tools                       |
+| ------------------------------------------------------------------ | ----------------------------------- | ------------------------------------------------------------------------- | --------------------------- |
+| [Telco Customer Churn](./eda/telco-churn/)                         | 7K telecom customers (California)   | Churn drivers, high-risk segmentation, A/B test design                    | pandas, seaborn, matplotlib |
+| [Forbes Highest-Paid Athletes](./eda/forbes-athletes/)             | Top 10 athletes per year, 1990–2020 | Earnings trends, sport dominance, concentration analysis                  | pandas, scipy, matplotlib   |
+| [Olist E-Commerce (Brazil)](./eda/olist-ecommerce/)                | ~100K orders, multiple tables       | Delivery delays, geographic analysis, seller risk, review impact          | pandas, seaborn, matplotlib |
+| [UK Online Retail](./eda/uk-retail/)                               | ~500K transactions, ~13 months      | Revenue trends, Pareto concentration, cohort retention, top products      | pandas, matplotlib, seaborn |
+| [Instacart Market Basket](./eda/instacart-market-basket-analysis/) | ~3.4M grocery orders, ~206K users   | Reorder behavior, day/hour patterns, staples vs discovery, buyer segments | pandas, matplotlib, seaborn |
 
 ---
 
@@ -72,7 +73,8 @@ data-portfolio/
     ├── telco-churn/
     ├── forbes-athletes/
     ├── olist-ecommerce/
-    └── uk-retail/
+    ├── uk-retail/
+    └── instacart-market-basket-analysis/
 ```
 
 Each project folder contains:
